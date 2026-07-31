@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { captureOwnerHubLead } from "@/lib/ownerHubLead";
 
 export const runtime = "nodejs";
 
@@ -117,6 +118,10 @@ export async function POST(request: Request) {
 
     const formData = await request.formData();
 
+    if (getOptionalText(formData, "website", 200)) {
+      return NextResponse.json({ success: true });
+    }
+
     const name = getRequiredText(formData, "name", 100);
     const phone = getRequiredText(formData, "phone", 40);
     const email = getRequiredText(formData, "email", 150);
@@ -222,6 +227,23 @@ export async function POST(request: Request) {
         content: Buffer.from(await photo.arrayBuffer()),
       })),
     );
+
+    try {
+      await captureOwnerHubLead({
+        name,
+        phone,
+        email,
+        service,
+        address,
+        description,
+        photos,
+      });
+    } catch (leadCaptureError) {
+      console.error(
+        "Owner Hub lead capture failed. Email fallback will continue:",
+        leadCaptureError,
+      );
+    }
 
     const fromEmail =
       process.env.ESTIMATE_FROM_EMAIL ??

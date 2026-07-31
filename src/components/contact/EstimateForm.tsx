@@ -285,6 +285,16 @@ export default function EstimateForm() {
             encType="multipart/form-data"
             className="grid gap-6 px-7 py-12 sm:px-10 sm:py-14 lg:px-12"
           >
+            <div hidden>
+              <label htmlFor="website">Website</label>
+              <input
+                autoComplete="off"
+                id="website"
+                name="website"
+                tabIndex={-1}
+                type="text"
+              />
+            </div>
             {status === "error" && (
               <div
                 role="alert"

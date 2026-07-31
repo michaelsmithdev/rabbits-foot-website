@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rabbit's Foot Handyman Services Website
 
-## Getting Started
+The production marketing and estimate-request website for
+[callrabbitsfoot.com](https://callrabbitsfoot.com), built with Next.js and
+TypeScript.
 
-First, run the development server:
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Copy `.env.example` to `.env.local` and add the required values. Do not commit
+`.env.local` or expose server-only keys with a `NEXT_PUBLIC_` prefix.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estimate request delivery
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`POST /api/estimate` validates contact details and up to five project photos,
+rejects the hidden spam field, emails Rabbit's Foot through Resend, sends a
+customer confirmation, and stores the lead in the secure Owner Hub database.
+Photos are copied into the private `lead-attachments` bucket and are opened from
+the authenticated Owner Hub with expiring signed links.
 
-## Learn More
+The Owner Hub connection uses these server-only variables:
 
-To learn more about Next.js, take a look at the following resources:
+- `SUPABASE_URL`
+- `SUPABASE_SERVICE_ROLE_KEY`
+- `SUPABASE_ORGANIZATION_ID`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+If those variables are temporarily unavailable, the existing email delivery
+continues so a customer request is not lost.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Release checks
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run build
+npm audit
+```
