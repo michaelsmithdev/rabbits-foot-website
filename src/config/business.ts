@@ -1,5 +1,13 @@
+const MOTTO_PARTS = ["Small Fixes.", "Big Difference."] as const;
+
 export const BUSINESS = {
   name: "Rabbit's Foot Handyman Services",
+  motto: {
+    lead: MOTTO_PARTS[0],
+    accent: MOTTO_PARTS[1],
+    full: MOTTO_PARTS.join(" "),
+  },
+  insuredLabel: "Fully Insured",
   websiteUrl: "https://www.callrabbitsfoot.com",
   email: "estimates@callrabbitsfoot.com",
   phone: {

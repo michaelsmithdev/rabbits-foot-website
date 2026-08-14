@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, Camera, PlayCircle } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowRight,
+  Camera,
+  PlayCircle,
+  ShieldCheck,
+} from "lucide-react";
 
 import Container from "@/components/layout/Container";
 import WorkGallery from "@/components/work/WorkGallery";
+import { BUSINESS } from "@/config/business";
 
 export const metadata: Metadata = {
   title: "Our Work | Rabbit's Foot Handyman Services",
@@ -34,13 +41,14 @@ export default function WorkPage() {
 
             <div className="relative grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
               <div>
-                <p className="text-xs font-black uppercase tracking-[0.3em] text-[#9adc08] sm:text-sm">
-                  Real work. Real results.
-                </p>
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#9adc08]/30 bg-[#9adc08]/10 px-4 py-2 text-xs font-black uppercase tracking-[0.24em] text-[#9adc08] sm:text-sm">
+                  <ShieldCheck aria-hidden="true" className="size-4" />
+                  {BUSINESS.insuredLabel}
+                </div>
                 <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.94] tracking-[-0.055em] sm:text-6xl lg:text-7xl xl:text-[5.25rem]">
-                  Built carefully.
+                  {BUSINESS.motto.lead}
                   <span className="mt-2 block text-[#84bd00]">
-                    Finished proudly.
+                    {BUSINESS.motto.accent}
                   </span>
                 </h1>
                 <p className="mt-8 max-w-3xl text-lg leading-8 text-white/70 sm:text-xl sm:leading-9">
@@ -107,7 +115,7 @@ export default function WorkPage() {
             <div className="relative mx-auto max-w-3xl">
               <p className="rf-eyebrow">Your project could be next</p>
               <h2 className="mt-5 text-4xl font-black leading-tight tracking-[-0.05em] sm:text-5xl">
-                Let&apos;s make a big difference in your home.
+                {BUSINESS.motto.full}
               </h2>
               <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-[#646964]">
                 Tell us what needs attention and share any helpful photos. We&apos;ll

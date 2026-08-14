@@ -4,6 +4,7 @@ import {
   Mail,
   MapPin,
   Phone,
+  ShieldCheck,
   Star,
 } from "lucide-react";
 
@@ -87,6 +88,14 @@ export default function Footer() {
             </p>
 
             <div className="mt-8 grid gap-4">
+              <div className="flex items-center gap-3 font-black text-white/90">
+                <ShieldCheck
+                  aria-hidden="true"
+                  className="size-5 shrink-0 text-[#84bd00]"
+                />
+                {BUSINESS.insuredLabel}
+              </div>
+
               <a
                 href={BUSINESS.phone.tel}
                 className="flex items-center gap-3 font-bold text-white/80 transition-colors hover:text-[#84bd00] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
@@ -186,9 +195,7 @@ export default function Footer() {
             All rights reserved.
           </p>
 
-          <p className="font-bold text-white/55">
-            Small fixes. Big difference.
-          </p>
+          <p className="font-bold text-white/55">{BUSINESS.motto.full}</p>
         </div>
       </Container>
     </footer>

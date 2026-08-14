@@ -12,6 +12,7 @@ const serviceHighlights = [
 ];
 
 const trustPoints = [
+  BUSINESS.insuredLabel,
   "Local service",
   "Honest communication",
   "Quality workmanship",
@@ -28,9 +29,9 @@ export default function Hero() {
           </p>
 
           <h1 className="mt-6 text-5xl font-black leading-[0.94] tracking-[-0.055em] text-black sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
-            Small fixes.
+            {BUSINESS.motto.lead}
             <span className="mt-2 block text-[#84bd00]">
-              Big difference.
+              {BUSINESS.motto.accent}
             </span>
           </h1>
 

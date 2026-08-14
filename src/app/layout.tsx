@@ -21,6 +21,7 @@ const localBusinessData = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
   name: BUSINESS.name,
+  slogan: BUSINESS.motto.full,
   description:
     "Handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, and nearby Michiana communities.",
   url: BUSINESS.websiteUrl,
@@ -85,7 +86,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Professional handyman services in Mishawaka, South Bend, Granger, Elkhart, and nearby Northern Indiana communities. Drywall repair, TV mounting, door repair, furniture assembly, fixture installation, and general home repairs.",
+    `${BUSINESS.motto.full} Fully insured handyman services in Mishawaka, South Bend, Granger, Elkhart, and nearby Northern Indiana communities.`,
 
   keywords: [
     "handyman Mishawaka",

@@ -17,6 +17,7 @@ import {
 } from "react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 import { featuredWork } from "@/data/workProjects";
 
 const slideDuration = 5500;
@@ -86,8 +87,10 @@ export default function WorkSlideshow() {
               Real local projects
             </p>
             <h2 className="mt-5 text-4xl font-black leading-[0.98] tracking-[-0.05em] sm:text-5xl lg:text-6xl">
-              Work that speaks
-              <span className="block text-[#84bd00]">for itself.</span>
+              {BUSINESS.motto.lead}
+              <span className="block text-[#84bd00]">
+                {BUSINESS.motto.accent}
+              </span>
             </h2>
           </div>
 
