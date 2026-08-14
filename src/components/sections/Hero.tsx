@@ -42,17 +42,17 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <Link
-              href="#estimate"
+              href="/contact#estimate-form"
               className="inline-flex min-h-14 items-center justify-center rounded-full bg-[#84bd00] px-8 text-base font-black text-black shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-[#75a900] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#84bd00]"
             >
               Request an Estimate
             </Link>
 
             <Link
-              href="#services"
+              href="/work"
               className="inline-flex min-h-14 items-center justify-center rounded-full border-2 border-black bg-white/85 px-8 text-base font-black text-black backdrop-blur-sm transition duration-200 hover:-translate-y-0.5 hover:bg-black hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
             >
-              Explore Services
+              See Recent Work
             </Link>
           </div>
 

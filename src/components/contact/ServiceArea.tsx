@@ -71,7 +71,7 @@ export default function ServiceArea() {
                 </div>
 
                 <a
-                  href="#estimate-form"
+                  href="/contact#estimate-form"
                   className="rf-button-primary mt-9 sm:w-auto"
                 >
                   Request Service

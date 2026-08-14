@@ -51,7 +51,7 @@ export default function ContactCTA() {
 
             <div className="flex min-w-0 flex-col gap-4 lg:min-w-72">
               <a
-                href="#estimate-form"
+                href="/contact#estimate-form"
                 className="rf-button-primary"
               >
                 Request an Estimate

@@ -57,7 +57,7 @@ export default function ContactHero() {
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                 <a
-                  href="#estimate-form"
+                  href="/contact#estimate-form"
                   className="rf-button-primary sm:w-auto"
                 >
                   Start Your Request
