@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 const trustPoints = [
   {
@@ -65,11 +66,11 @@ export default function EstimateCTA() {
                 </Link>
 
                 <a
-                  href="tel:+15747035978"
+                  href={BUSINESS.phone.tel}
                   className="rf-button-secondary sm:w-auto"
                 >
                   <Phone aria-hidden="true" className="size-5" />
-                  Call (574) 703-5978
+                  Call {BUSINESS.phone.display}
                 </a>
               </div>
             </div>

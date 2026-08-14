@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { BUSINESS } from "@/config/business";
 import { captureOwnerHubLead } from "@/lib/ownerHubLead";
 
 export const runtime = "nodejs";
@@ -440,8 +441,8 @@ export async function POST(request: Request) {
         "",
         "Submitting this request does not confirm an appointment.",
         "",
-        "Rabbit's Foot Handyman Services",
-        "(574) 703-5978",
+        BUSINESS.name,
+        BUSINESS.phone.display,
         "callrabbitsfoot@gmail.com",
       ].join("\n"),
       html: `
@@ -499,10 +500,10 @@ export async function POST(request: Request) {
 
                 <p style="margin:8px 0 0;color:#666666;">
                   <a
-                    href="tel:+15747035978"
+                    href="${BUSINESS.phone.tel}"
                     style="color:#5f8700;text-decoration:none;"
                   >
-                    (574) 703-5978
+                    ${BUSINESS.phone.display}
                   </a>
                 </p>
 

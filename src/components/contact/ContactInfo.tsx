@@ -4,9 +4,11 @@ import {
   Mail,
   MapPin,
   Phone,
+  Star,
 } from "lucide-react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 export default function ContactInfo() {
   return (
@@ -51,10 +53,10 @@ export default function ContactInfo() {
               </p>
 
               <a
-                href="tel:+15747035978"
+                href={BUSINESS.phone.tel}
                 className="mt-7 inline-flex items-center gap-2 text-xl font-black text-[#84bd00] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
               >
-                (574) 703-5978
+                {BUSINESS.phone.display}
                 <ArrowUpRight aria-hidden="true" className="size-5" />
               </a>
             </div>
@@ -85,10 +87,10 @@ export default function ContactInfo() {
               </p>
 
               <a
-                href="mailto:estimates@callrabbitsfoot.com"
+                href={`mailto:${BUSINESS.email}`}
                 className="mt-7 inline-flex max-w-full items-center gap-2 break-all text-lg font-black text-black focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-black/20 sm:text-xl"
               >
-                estimates@callrabbitsfoot.com
+                {BUSINESS.email}
                 <ArrowUpRight
                   aria-hidden="true"
                   className="size-5 shrink-0"
@@ -98,7 +100,7 @@ export default function ContactInfo() {
           </article>
         </div>
 
-        <div className="mt-5 grid gap-5 md:grid-cols-2">
+        <div className="mt-5 grid gap-5 md:grid-cols-3">
           <article className="rf-card p-7 sm:p-8">
             <div className="flex items-start gap-5">
               <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#84bd00] text-black">
@@ -140,6 +142,30 @@ export default function ContactInfo() {
                     <strong className="text-black">By appointment</strong>
                   </p>
                 </div>
+              </div>
+            </div>
+          </article>
+
+          <article className="rf-card p-7 sm:p-8">
+            <div className="flex items-start gap-5">
+              <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#84bd00] text-black">
+                <Star aria-hidden="true" className="size-7 fill-black" />
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-black tracking-[-0.03em] text-black">
+                  Google Reviews
+                </h3>
+
+                <a
+                  href={BUSINESS.googleReviewUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-3 inline-flex items-center gap-2 font-black text-[#527700] underline decoration-2 underline-offset-4 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
+                >
+                  Share your experience
+                  <ArrowUpRight aria-hidden="true" className="size-5" />
+                </a>
               </div>
             </div>
           </article>

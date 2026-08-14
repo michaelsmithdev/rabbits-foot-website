@@ -4,9 +4,11 @@ import {
   Mail,
   MapPin,
   Phone,
+  Star,
 } from "lucide-react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 const navigationLinks = [
   { label: "Home", href: "/" },
@@ -85,25 +87,38 @@ export default function Footer() {
 
             <div className="mt-8 grid gap-4">
               <a
-                href="tel:+15747035978"
+                href={BUSINESS.phone.tel}
                 className="flex items-center gap-3 font-bold text-white/80 transition-colors hover:text-[#84bd00] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
               >
                 <Phone
                   aria-hidden="true"
                   className="size-5 shrink-0 text-[#84bd00]"
                 />
-                (574) 703-5978
+                {BUSINESS.phone.display}
               </a>
 
               <a
-                href="mailto:estimates@callrabbitsfoot.com"
+                href={`mailto:${BUSINESS.email}`}
                 className="flex items-center gap-3 break-all font-bold text-white/80 transition-colors hover:text-[#84bd00] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
               >
                 <Mail
                   aria-hidden="true"
                   className="size-5 shrink-0 text-[#84bd00]"
                 />
-                estimates@callrabbitsfoot.com
+                {BUSINESS.email}
+              </a>
+
+              <a
+                href={BUSINESS.googleReviewUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-3 font-bold text-white/80 transition-colors hover:text-[#84bd00] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
+              >
+                <Star
+                  aria-hidden="true"
+                  className="size-5 shrink-0 fill-[#84bd00] text-[#84bd00]"
+                />
+                Review us on Google
               </a>
 
               <div className="flex max-w-md items-start gap-3 text-white/60">

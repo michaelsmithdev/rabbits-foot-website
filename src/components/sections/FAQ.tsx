@@ -4,6 +4,7 @@ import { ChevronDown, Phone } from "lucide-react";
 import { useState } from "react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 const faqs = [
   {
@@ -64,7 +65,7 @@ export default function FAQ() {
             </p>
 
             <a
-              href="tel:+15747035978"
+              href={BUSINESS.phone.tel}
               className="mt-8 inline-flex min-h-14 items-center justify-center gap-3 rounded-full border-2 border-[#84bd00] bg-[#101210] px-8 font-black shadow-[0_10px_24px_rgba(16,18,16,0.15)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30 sm:w-auto"
               style={{
                 color: "#84bd00",

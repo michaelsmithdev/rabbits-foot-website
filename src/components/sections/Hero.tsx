@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 const serviceHighlights = [
   "Drywall repair",
@@ -120,7 +121,7 @@ export default function Hero() {
             </ul>
 
             <a
-              href="tel:+15747035978"
+              href={BUSINESS.phone.tel}
               className="mt-8 block rounded-2xl bg-[#84bd00] p-6 text-black transition duration-200 hover:bg-[#75a900]"
             >
               <span className="block text-sm font-black uppercase tracking-[0.2em]">
@@ -128,7 +129,7 @@ export default function Hero() {
               </span>
 
               <span className="mt-2 block text-2xl font-black sm:text-3xl">
-                (574) 703-5978
+                {BUSINESS.phone.display}
               </span>
             </a>
           </div>

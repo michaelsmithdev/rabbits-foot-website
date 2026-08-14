@@ -11,6 +11,7 @@ import {
 } from "react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 const navigationLinks = [
   { label: "Home", href: "/" },
@@ -35,6 +36,10 @@ export default function Header() {
   }, []);
 
   function isActiveLink(href: string) {
+    if (!pathname) {
+      return false;
+    }
+
     if (href === "/") {
       return pathname === "/";
     }
@@ -120,11 +125,11 @@ export default function Header() {
 
         <div className="hidden items-center gap-4 xl:flex">
           <a
-            href="tel:+15747035978"
+            href={BUSINESS.phone.tel}
             className="inline-flex items-center gap-2 text-sm font-black text-[#252825] transition-colors hover:text-[#527700]"
           >
             <Phone aria-hidden="true" className="size-4 text-[#679500]" />
-            (574) 703-5978
+            {BUSINESS.phone.display}
           </a>
 
           <Link
@@ -189,9 +194,9 @@ export default function Header() {
           </nav>
 
           <div className="mt-5 grid gap-3 border-t border-black/10 pt-5">
-            <a href="tel:+15747035978" className="rf-button-secondary">
+            <a href={BUSINESS.phone.tel} className="rf-button-secondary">
               <Phone aria-hidden="true" className="size-5" />
-              Call (574) 703-5978
+              Call {BUSINESS.phone.display}
             </a>
 
             <Link

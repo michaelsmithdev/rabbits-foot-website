@@ -5,6 +5,7 @@ import {
 } from "lucide-react";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 export default function ContactCTA() {
   return (
@@ -37,14 +38,14 @@ export default function ContactCTA() {
               </p>
 
               <a
-                href="mailto:estimates@callrabbitsfoot.com"
+                href={`mailto:${BUSINESS.email}`}
                 className="mt-7 inline-flex max-w-full items-center gap-3 break-all font-bold text-white/70 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
               >
                 <Mail
                   aria-hidden="true"
                   className="size-5 shrink-0 text-[#84bd00]"
                 />
-                estimates@callrabbitsfoot.com
+                {BUSINESS.email}
               </a>
             </div>
 
@@ -58,11 +59,11 @@ export default function ContactCTA() {
               </a>
 
               <a
-                href="tel:+15747035978"
+                href={BUSINESS.phone.tel}
                 className="rf-button-secondary"
               >
                 <Phone aria-hidden="true" className="size-5" />
-                Call (574) 703-5978
+                Call {BUSINESS.phone.display}
               </a>
             </div>
           </div>

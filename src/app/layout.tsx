@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import { BUSINESS } from "@/config/business";
 
 import "./globals.css";
 
@@ -19,14 +20,14 @@ const geistMono = Geist_Mono({
 const localBusinessData = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  name: "Rabbit's Foot Handyman Services",
+  name: BUSINESS.name,
   description:
     "Handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, and nearby Michiana communities.",
-  url: "https://www.callrabbitsfoot.com",
+  url: BUSINESS.websiteUrl,
   logo: "https://www.callrabbitsfoot.com/logo.png",
   image: "https://www.callrabbitsfoot.com/logo.png",
-  telephone: "+1-574-703-5978",
-  email: "estimates@callrabbitsfoot.com",
+  telephone: BUSINESS.phone.international,
+  email: BUSINESS.email,
   areaServed: [
     {
       "@type": "City",
@@ -65,9 +66,9 @@ const localBusinessData = {
   ],
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+1-574-703-5978",
+    telephone: BUSINESS.phone.international,
     contactType: "customer service",
-    email: "estimates@callrabbitsfoot.com",
+    email: BUSINESS.email,
     availableLanguage: "English",
   },
 };

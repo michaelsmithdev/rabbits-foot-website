@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import Container from "@/components/layout/Container";
+import { BUSINESS } from "@/config/business";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Rabbit's Foot Owner Hub",
@@ -192,10 +193,10 @@ export default function PrivacyPolicyPage() {
                   <p>
                     Phone:{" "}
                     <a
-                      href="tel:+15747035978"
+                      href={BUSINESS.phone.tel}
                       className="font-bold text-black underline"
                     >
-                      (574) 703-5978
+                      {BUSINESS.phone.display}
                     </a>
                   </p>
                 </div>
