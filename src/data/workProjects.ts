@@ -2,6 +2,9 @@ export type WorkImage = {
   src: string;
   alt: string;
   caption: string;
+  // CSS object-position focal point so portrait photos crop on the subject
+  // (e.g. "50% 0%" keeps a gable/ceiling at the top of the frame).
+  position?: string;
 };
 
 export type WorkVideo = {
