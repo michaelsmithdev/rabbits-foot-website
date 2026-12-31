@@ -10,7 +10,11 @@ import {
 } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 
-import { workProjects } from "@/data/workProjects";
+import BeforeAfter from "@/components/work/BeforeAfter";
+import { galleryProjects } from "@/data/galleryProjects";
+import { workProjects as existingWorkProjects } from "@/data/workProjects";
+
+const workProjects = [...existingWorkProjects, ...galleryProjects];
 
 type Selection = {
   projectIndex: number;
@@ -107,6 +111,14 @@ export default function WorkGallery() {
               </p>
             </div>
 
+            {project.beforeAfter ? (
+              <BeforeAfter
+                before={project.beforeAfter.before}
+                after={project.beforeAfter.after}
+                title={project.title}
+              />
+            ) : null}
+
             <div className="mt-8 grid auto-rows-[15rem] gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {project.images.map((image, imageIndex) => {
                 const isFeature = imageIndex === 0;
@@ -132,6 +144,7 @@ export default function WorkGallery() {
                           ? "(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 55vw"
                           : "(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 25vw"
                       }
+                      loading="lazy"
                       className="object-cover transition duration-500 group-hover:scale-[1.035]"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
