@@ -18,6 +18,7 @@ export type WorkProject = {
   summary: string;
   cover: WorkImage;
   images: WorkImage[];
+  beforeAfter?: { before: WorkImage; after: WorkImage };
   video?: WorkVideo;
 };
 
