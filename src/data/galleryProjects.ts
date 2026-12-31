@@ -29,10 +29,10 @@ export const galleryProjects: WorkProject[] = [
     category: "Residential work",
     title: "Bedroom ceiling repair, paint and TV mounting",
     summary: "Drywall ceiling repair, painting and TV mounting in Mishawaka, South Bend, Granger, Elkhart and Michiana..",
-    cover: { src: "/work/gallery/bedroom-ceiling-tv/bedroom-04-after.webp", alt: "Bedroom ceiling repair, paint and TV mounting after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Bedroom ceiling repair, paint and TV mounting" },
+    cover: { src: "/work/gallery/bedroom-ceiling-tv/bedroom-03-after.webp", alt: "Bedroom ceiling repair, paint and TV mounting after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Bedroom ceiling repair, paint and TV mounting" },
     beforeAfter: {
       before: { src: "/work/gallery/bedroom-ceiling-tv/bedroom-01-before.webp", alt: "Bedroom ceiling repair, paint and TV mounting before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Bedroom ceiling repair, paint and TV mounting" },
-      after: { src: "/work/gallery/bedroom-ceiling-tv/bedroom-04-after.webp", alt: "Bedroom ceiling repair, paint and TV mounting after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Bedroom ceiling repair, paint and TV mounting" },
+      after: { src: "/work/gallery/bedroom-ceiling-tv/bedroom-03-after.webp", alt: "Bedroom ceiling repair, paint and TV mounting after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Bedroom ceiling repair, paint and TV mounting" },
     },
     images: [
       { src: "/work/gallery/bedroom-ceiling-tv/bedroom-01-before.webp", alt: "Bedroom ceiling repair, paint and TV mounting before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Bedroom ceiling repair, paint and TV mounting" },
@@ -94,10 +94,10 @@ export const galleryProjects: WorkProject[] = [
     category: "Residential work",
     title: "Drop ceiling and LED lighting rehab",
     summary: "Ceiling tile, lighting and door repair in Mishawaka, South Bend, Granger, Elkhart and Michiana..",
-    cover: { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-04-after.webp", alt: "Drop ceiling and LED lighting rehab after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Drop ceiling and LED lighting rehab" },
+    cover: { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-02-after.webp", alt: "Drop ceiling and LED lighting rehab after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Drop ceiling and LED lighting rehab" },
     beforeAfter: {
       before: { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-01-before.webp", alt: "Drop ceiling and LED lighting rehab before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Drop ceiling and LED lighting rehab" },
-      after: { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-04-after.webp", alt: "Drop ceiling and LED lighting rehab after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Drop ceiling and LED lighting rehab" },
+      after: { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-02-after.webp", alt: "Drop ceiling and LED lighting rehab after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Drop ceiling and LED lighting rehab" },
     },
     images: [
       { src: "/work/gallery/drop-ceiling-rehab/drop-ceiling-01-before.webp", alt: "Drop ceiling and LED lighting rehab before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Drop ceiling and LED lighting rehab" },
@@ -278,10 +278,10 @@ export const galleryProjects: WorkProject[] = [
     category: "Commercial work",
     title: "Commercial metal door weather seal",
     summary: "Commercial door repair and weather seal in Mishawaka, South Bend, Granger, Elkhart and Michiana..",
-    cover: { src: "/work/gallery/commercial-metal-door/commercial-metal-door-04-after.webp", alt: "Commercial metal door weather seal after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Commercial metal door weather seal" },
+    cover: { src: "/work/gallery/commercial-metal-door/commercial-metal-door-03-after.webp", alt: "Commercial metal door weather seal after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Commercial metal door weather seal" },
     beforeAfter: {
       before: { src: "/work/gallery/commercial-metal-door/commercial-metal-door-01-before.webp", alt: "Commercial metal door weather seal before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Commercial metal door weather seal" },
-      after: { src: "/work/gallery/commercial-metal-door/commercial-metal-door-04-after.webp", alt: "Commercial metal door weather seal after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Commercial metal door weather seal" },
+      after: { src: "/work/gallery/commercial-metal-door/commercial-metal-door-03-after.webp", alt: "Commercial metal door weather seal after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Commercial metal door weather seal" },
     },
     images: [
       { src: "/work/gallery/commercial-metal-door/commercial-metal-door-01-before.webp", alt: "Commercial metal door weather seal before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Commercial metal door weather seal" },
