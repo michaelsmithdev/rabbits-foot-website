@@ -70,7 +70,7 @@ export default function WhyChoose() {
                   <p className="font-black">Proudly serving Michiana</p>
 
                   <p className="mt-1 text-sm leading-6 text-white/65">
-                    Mishawaka, South Bend, Granger, Elkhart, and surrounding
+                    Mishawaka, South Bend, Granger, Elkhart, La Porte, and surrounding
                     communities.
                   </p>
                 </div>

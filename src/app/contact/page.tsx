@@ -9,7 +9,7 @@ import ServiceArea from "@/components/contact/ServiceArea";
 export const metadata: Metadata = {
   title: "Request a Handyman Estimate",
   description:
-    "Request a free estimate from Rabbit's Foot Handyman Services for repairs, installations, assembly, and home improvements in Mishawaka, South Bend, Granger, Elkhart, and nearby communities.",
+    "Request a free estimate from Rabbit's Foot Handyman Services for repairs, installations, assembly, and home improvements in Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby communities.",
 };
 
 export default function ContactPage() {

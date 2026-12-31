@@ -11,6 +11,7 @@ const primaryCities = [
   "South Bend",
   "Granger",
   "Elkhart",
+  "La Porte",
 ];
 
 const nearbyAreas = [

@@ -18,4 +18,11 @@ export const BUSINESS = {
     international: "+1-574-334-8410",
   },
   googleReviewUrl: "https://g.page/r/CUF3RlgX_N3XEBM/review",
+  hours: "Mon-Fri 8am-5pm, weekends by appointment",
+  socials: {
+    facebook: "https://www.facebook.com/profile.php?id=61592142656481",
+    yelp: "https://www.yelp.com/biz/rabbits-foot-handyman-services-south-bend",
+    nextdoor:
+      "https://nextdoor.com/page/rabbits-foot-handyman-services-llc-south-bend-in",
+  },
 } as const;
