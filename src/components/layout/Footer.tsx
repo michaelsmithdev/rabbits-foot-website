@@ -11,6 +11,14 @@ import {
 import Container from "@/components/layout/Container";
 import { BUSINESS } from "@/config/business";
 
+const townLinks = [
+  { label: "Handyman in South Bend", href: "/handyman-south-bend" },
+  { label: "Handyman in Granger", href: "/handyman-granger" },
+  { label: "Handyman in Elkhart", href: "/handyman-elkhart" },
+  { label: "Handyman in La Porte", href: "/handyman-la-porte" },
+  { label: "Drywall Repair", href: "/drywall-repair" },
+];
+
 const navigationLinks = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
@@ -84,7 +92,7 @@ export default function Footer() {
 
             <p className="mt-6 max-w-md leading-7 text-white/65">
               Dependable handyman services throughout Mishawaka, South Bend,
-              Granger, Elkhart, and surrounding Michiana communities.
+              Granger, Elkhart, La Porte, and surrounding Michiana communities.
             </p>
 
             <div className="mt-8 grid gap-4">
@@ -131,6 +139,17 @@ export default function Footer() {
                 Review us on Google
               </a>
 
+              <p className="font-bold text-white/80">
+                Mon-Fri 8am-5pm, weekends by appointment
+              </p>
+
+              <nav aria-label="Rabbit's Foot profiles" className="flex flex-wrap gap-x-5 gap-y-2 font-bold">
+                <a href={BUSINESS.socials.facebook} target="_blank" rel="noreferrer" className="text-white/80 transition-colors hover:text-[#84bd00]">Facebook</a>
+                <a href={BUSINESS.socials.yelp} target="_blank" rel="noreferrer" className="text-white/80 transition-colors hover:text-[#84bd00]">Yelp</a>
+                <a href={BUSINESS.socials.nextdoor} target="_blank" rel="noreferrer" className="text-white/80 transition-colors hover:text-[#84bd00]">Nextdoor</a>
+                <a href={BUSINESS.googleReviewUrl} target="_blank" rel="noreferrer" className="text-white/80 transition-colors hover:text-[#84bd00]">Google reviews</a>
+              </nav>
+
               <div className="flex max-w-md items-start gap-3 text-white/60">
                 <MapPin
                   aria-hidden="true"
@@ -138,7 +157,7 @@ export default function Footer() {
                 />
 
                 <span className="leading-7">
-                  Serving Mishawaka, South Bend, Granger, Elkhart, and nearby
+                  Serving Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby
                   communities.
                 </span>
               </div>
@@ -176,6 +195,17 @@ export default function Footer() {
                   className="w-fit font-bold text-white/65 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#84bd00]/30"
                 >
                   {service.label}
+                </Link>
+              ))}
+            </nav>
+
+            <h2 className="mt-10 text-sm font-black uppercase tracking-[0.24em] text-[#84bd00]">
+              Service Areas
+            </h2>
+            <nav aria-label="Service areas" className="mt-6 grid gap-4">
+              {townLinks.map((link) => (
+                <Link key={link.href} href={link.href} className="w-fit font-bold text-white/65 transition-colors hover:text-white">
+                  {link.label}
                 </Link>
               ))}
             </nav>

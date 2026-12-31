@@ -113,7 +113,7 @@ export default function ContactInfo() {
                 </h3>
 
                 <p className="mt-3 leading-7 text-neutral-600">
-                  Mishawaka, South Bend, Granger, Elkhart, and surrounding
+                  Mishawaka, South Bend, Granger, Elkhart, La Porte, and surrounding
                   Northern Indiana communities.
                 </p>
               </div>

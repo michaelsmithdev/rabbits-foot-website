@@ -13,7 +13,7 @@ import WorkGallery from "@/components/work/WorkGallery";
 import { BUSINESS } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "Our Work | Rabbit's Foot Handyman Services",
+  title: "Our Work",
   description:
     "See 107 real Rabbit's Foot Handyman Services project photos in Michiana, including tub replacement, drywall repair, painting, doors, siding, and commercial restroom renovation before and after work.",
 };
@@ -46,7 +46,7 @@ export default function WorkPage() {
                   {BUSINESS.insuredLabel}
                 </div>
                 <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.94] tracking-[-0.055em] sm:text-6xl lg:text-7xl xl:text-[5.25rem]">
-                  {BUSINESS.motto.lead}
+                  {BUSINESS.motto.lead}{" "}
                   <span className="mt-2 block text-[#84bd00]">
                     {BUSINESS.motto.accent}
                   </span>

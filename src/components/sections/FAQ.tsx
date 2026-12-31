@@ -10,7 +10,7 @@ const faqs = [
   {
     question: "What areas do you serve?",
     answer:
-      "Rabbit's Foot serves Mishawaka, South Bend, Granger, Elkhart, and nearby Northern Indiana communities. Contact us if you are unsure whether your address is within our service area.",
+      "Rabbit's Foot serves Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby Northern Indiana communities. Contact us if you are unsure whether your address is within our service area.",
   },
   {
     question: "How do I request an estimate?",
@@ -30,7 +30,12 @@ const faqs = [
   {
     question: "What types of projects do you handle?",
     answer:
-      "Common services include drywall repair, TV mounting, ceiling fan installation, furniture assembly, door repair, painting, and other smaller home repair or improvement projects.",
+      "Common services include drywall and ceiling repair, texture matching, minor plumbing, flooring and tile repair, siding repair, TV mounting, ceiling fan installation, furniture assembly, door repair, painting, rental turnovers, and commercial property maintenance.",
+  },
+  {
+    question: "What are your hours?",
+    answer:
+      "Monday through Friday, 8am to 5pm, with weekends by appointment. Emergency service is available, call or text (574) 334-8410.",
   },
   {
     question: "How quickly will you respond?",
@@ -118,8 +123,9 @@ export default function FAQ() {
                     </button>
                   </h3>
 
-                  {isOpen && (
+                  {(
                     <div
+                      hidden={!isOpen}
                       id={answerId}
                       role="region"
                       aria-labelledby={questionId}

@@ -46,7 +46,7 @@ const expectations = [
 export const metadata: Metadata = {
   title: "About Our Handyman Service",
   description:
-    "Learn about Rabbit's Foot Handyman Services and our commitment to dependable repairs, careful workmanship, and clear communication throughout Mishawaka and nearby communities.",
+    "Meet Michael Smith, owner-operator of Rabbit's Foot Handyman Services, serving Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby Michiana communities.",
 };
 
 export default function AboutPage() {
@@ -76,7 +76,9 @@ export default function AboutPage() {
                 </h1>
 
                 <p className="mt-8 max-w-3xl text-lg leading-8 text-white/70 sm:text-xl sm:leading-9">
-                  Rabbit&apos;s Foot helps homeowners complete repairs,
+                  I&apos;m Michael Smith, owner-operator of Rabbit&apos;s Foot
+                  Handyman Services. When you call, you get me, not a crew you
+                  never met. Rabbit&apos;s Foot helps homeowners complete repairs,
                   installations, assembly projects, and smaller improvements
                   with clear communication and respect for their homes.
                 </p>
@@ -93,7 +95,7 @@ export default function AboutPage() {
 
                 <p className="mt-3 leading-7 text-white/65">
                   Based in the Mishawaka area and serving South Bend, Granger,
-                  Elkhart, and surrounding Northern Indiana communities.
+                  Elkhart, La Porte, and surrounding Northern Indiana communities.
                 </p>
               </div>
             </div>

@@ -4,7 +4,13 @@ import type { LucideIcon } from "lucide-react";
 import {
   ArrowRight,
   Brush,
+  Building2,
   Check,
+  Droplets,
+  Home,
+  KeyRound,
+  Layers,
+  LayoutGrid,
   CircleHelp,
   DoorOpen,
   Drill,
@@ -132,6 +138,69 @@ const services: Service[] = [
     ],
   },
   {
+    id: "minor-plumbing",
+    title: "Minor Plumbing Repairs",
+    shortDescription: "Faucets, disposals, supply lines, and small leak repairs.",
+    description:
+      "From a dripping faucet to a leaking disposal or a hidden copper leak converted to PEX, we handle the smaller plumbing repairs that keep kitchens and bathrooms working. Send pictures first and we will tell you if it is a fit.",
+    icon: Droplets,
+    included: ["Faucet repair and replacement", "Garbage disposal replacement", "Supply line and shutoff repairs", "Small leak tracing", "Drain and trap repairs", "Toilet component repairs"],
+  },
+  {
+    id: "flooring-repair",
+    title: "Flooring Repair",
+    shortDescription: "Board, plank, and subfloor repairs that blend with your floor.",
+    description:
+      "Damaged boards, soft spots, and worn transitions do not always mean a whole new floor. We repair and replace damaged sections and make the area solid and presentable again.",
+    icon: Layers,
+    included: ["Damaged board replacement", "Vinyl plank repairs", "Subfloor patching", "Transition strips", "Squeak and soft-spot repairs", "Trim and shoe molding"],
+  },
+  {
+    id: "tile-repair",
+    title: "Tile Repair",
+    shortDescription: "Cracked tile replacement, grout, and caulk renewal.",
+    description:
+      "One cracked tile or failing caulk line can let water where it should not go. We replace damaged tiles, refresh grout and caulk, and reseal wet areas.",
+    icon: LayoutGrid,
+    included: ["Single tile replacement", "Grout repair", "Caulk removal and renewal", "Shower and tub sealing", "Backsplash repairs", "Loose tile resetting"],
+  },
+  {
+    id: "siding-repair",
+    title: "Siding Repair",
+    shortDescription: "Missing, loose, or damaged siding matched and replaced.",
+    description:
+      "Wind damage and loose panels leave your home exposed. We source the closest matching siding, replace missing or damaged pieces, and secure loose sections.",
+    icon: Home,
+    included: ["Missing panel replacement", "Loose siding re-securing", "Color and profile matching", "Trim and corner repairs", "Storm damage repairs", "Fascia and soffit touch-ups"],
+  },
+  {
+    id: "rental-turnovers",
+    title: "Rental Turnovers",
+    shortDescription: "Punch-list repairs that get units rent-ready fast.",
+    description:
+      "Landlords and property managers send us the punch list and pictures, and we knock out drywall, paint, doors, fixtures, and the small stuff in one visit where possible.",
+    icon: KeyRound,
+    included: ["Turnover punch lists", "Drywall and paint touch-ups", "Door and lock hardware", "Fixture replacement", "Caulking and sealing", "Before and after photos"],
+  },
+  {
+    id: "commercial-property-maintenance",
+    title: "Commercial & Property Maintenance",
+    shortDescription: "Restrooms, doors, lighting, and weekly building walks.",
+    description:
+      "Retail, restaurant, and warehouse maintenance without the runaround: restroom repairs, door hardware, lighting, drywall, and scheduled building walks with photo reports.",
+    icon: Building2,
+    included: ["Commercial restroom repairs", "Door hardware and weatherstripping", "Lighting replacement", "Drywall and paint repairs", "Weekly building walks", "Photo reporting"],
+  },
+  {
+    id: "ceiling-repair-texture-matching",
+    title: "Ceiling Repair & Texture Matching",
+    shortDescription: "Water-damaged ceilings repaired and blended to match.",
+    description:
+      "Leak stains, sagging drywall, and holes get cut out, patched, textured to match the surrounding ceiling, and painted so the repair disappears.",
+    icon: Brush,
+    included: ["Water damage cut-out and patch", "Texture matching", "Popcorn and knockdown blending", "Ceiling painting", "Light fixture reinstallation", "Stain blocking"],
+  },
+  {
     id: "general-handyman-repairs",
     title: "General Handyman Repairs",
     shortDescription:
@@ -153,7 +222,7 @@ const services: Service[] = [
 export const metadata: Metadata = {
   title: "Handyman Services in Mishawaka, IN",
   description:
-    "Explore Rabbit's Foot handyman services in Mishawaka, South Bend, Granger, Elkhart, and nearby communities. Services include drywall repair, TV mounting, furniture assembly, door repair, painting, and home improvements.",
+    "Explore Rabbit's Foot handyman services in Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby communities. Services include drywall and ceiling repair, texture matching, minor plumbing, flooring and tile repair, siding repair, TV mounting, furniture assembly, door repair, painting, rental turnovers, and commercial maintenance.",
 };
 
 function ServiceCard({ service }: { service: Service }) {

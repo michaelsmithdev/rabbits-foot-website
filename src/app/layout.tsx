@@ -23,7 +23,7 @@ const localBusinessData = {
   name: BUSINESS.name,
   slogan: BUSINESS.motto.full,
   description:
-    "Handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, and nearby Michiana communities.",
+    "Handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby Michiana communities.",
   url: BUSINESS.websiteUrl,
   logo: "https://www.callrabbitsfoot.com/logo.png",
   image: "https://www.callrabbitsfoot.com/logo.png",
@@ -45,6 +45,10 @@ const localBusinessData = {
     {
       "@type": "City",
       name: "Elkhart",
+    },
+    {
+      "@type": "City",
+      name: "La Porte",
     },
     {
       "@type": "AdministrativeArea",
@@ -86,10 +90,14 @@ export const metadata: Metadata = {
   },
 
   description:
-    `${BUSINESS.motto.full} Fully insured handyman services in Mishawaka, South Bend, Granger, Elkhart, and nearby Northern Indiana communities.`,
+    `${BUSINESS.motto.full} Fully insured handyman services in Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby Northern Indiana communities.`,
 
   keywords: [
     "handyman Mishawaka",
+    "handyman South Bend IN",
+    "handyman Granger IN",
+    "handyman Elkhart IN",
+    "handyman La Porte IN",
     "handyman South Bend",
     "handyman services",
     "home repair Mishawaka",
@@ -117,7 +125,7 @@ export const metadata: Metadata = {
     title:
       "Rabbit's Foot Handyman Services | Handyman in Mishawaka, IN",
     description:
-      "Professional handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, and nearby Michiana communities.",
+      "Professional handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby Michiana communities.",
     images: [
       {
         url: "/logo.png",
@@ -131,7 +139,7 @@ export const metadata: Metadata = {
     title:
       "Rabbit's Foot Handyman Services | Handyman in Mishawaka, IN",
     description:
-      "Professional handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, and nearby communities.",
+      "Professional handyman and home repair services throughout Mishawaka, South Bend, Granger, Elkhart, La Porte, and nearby communities.",
     images: ["/logo.png"],
   },
 
