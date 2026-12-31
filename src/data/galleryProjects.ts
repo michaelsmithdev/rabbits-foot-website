@@ -1,6 +1,6 @@
 import type { WorkProject } from "@/data/workProjects";
 
-// 81 approved job photos in 26 project categories, added 2026-12-31.
+// 82 approved job photos in 26 project categories, added 2026-12-31.
 // Images are optimized WebP (max 1600px) decoded at build time from
 // public/work/gallery/**/*.webp.b64.txt by scripts/decode-gallery-images.mjs,
 // because the GitHub connector used for this change only pushes UTF-8 text.
@@ -178,11 +178,16 @@ export const galleryProjects: WorkProject[] = [
     category: "Residential work",
     title: "Siding repair and color match",
     summary: "Siding repair in Mishawaka, South Bend, Granger, Elkhart and Michiana..",
-    cover: { src: "/work/gallery/siding-repair/siding-03-after.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
+    cover: { src: "/work/gallery/siding-repair/siding-04-after-closeup.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
+    beforeAfter: {
+      before: { src: "/work/gallery/siding-repair/siding-00-before.webp", alt: "Siding repair and color match before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Siding repair and color match" },
+      after: { src: "/work/gallery/siding-repair/siding-04-after-closeup.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
+    },
     images: [
+      { src: "/work/gallery/siding-repair/siding-00-before.webp", alt: "Siding repair and color match before by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "Before: Siding repair and color match" },
       { src: "/work/gallery/siding-repair/siding-01-during.webp", alt: "Siding repair and color match during by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "In progress: Siding repair and color match" },
       { src: "/work/gallery/siding-repair/siding-02-after.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
-      { src: "/work/gallery/siding-repair/siding-03-after.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
+      { src: "/work/gallery/siding-repair/siding-04-after-closeup.webp", alt: "Siding repair and color match after by Rabbit's Foot Handyman Services in Michiana, Indiana", caption: "After: Siding repair and color match" },
     ],
   },
   {
