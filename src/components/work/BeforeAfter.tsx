@@ -17,12 +17,13 @@ export default function BeforeAfter({
   const [position, setPosition] = useState(50);
 
   return (
-    <figure className="relative mt-8 aspect-[4/3] overflow-hidden rounded-[1.5rem] border border-black/10 bg-[#101210] shadow-[0_16px_45px_rgba(16,18,16,0.08)] sm:aspect-[16/9]">
+    <figure className="relative mt-8 aspect-[4/5] overflow-hidden rounded-[1.5rem] border border-black/10 bg-[#101210] shadow-[0_16px_45px_rgba(16,18,16,0.08)] sm:aspect-[4/3] lg:aspect-[16/10]">
       <Image
         src={after.src}
         alt={after.alt}
         fill
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 80vw"
+        style={{ objectPosition: after.position }}
         className="object-cover"
       />
       <div
@@ -34,6 +35,7 @@ export default function BeforeAfter({
           alt={before.alt}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 80vw"
+          style={{ objectPosition: before.position }}
           className="object-cover"
         />
       </div>

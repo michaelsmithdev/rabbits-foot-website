@@ -15,11 +15,11 @@ import { BUSINESS } from "@/config/business";
 export const metadata: Metadata = {
   title: "Our Work | Rabbit's Foot Handyman Services",
   description:
-    "See 106 real Rabbit's Foot Handyman Services project photos in Michiana, including tub replacement, drywall repair, painting, doors, siding, and commercial restroom renovation before and after work.",
+    "See 107 real Rabbit's Foot Handyman Services project photos in Michiana, including tub replacement, drywall repair, painting, doors, siding, and commercial restroom renovation before and after work.",
 };
 
 const galleryFacts = [
-  { value: "106", label: "Real project photos" },
+  { value: "107", label: "Real project photos" },
   { value: "30", label: "Project albums" },
   { value: "1", label: "Video walkthrough" },
 ];

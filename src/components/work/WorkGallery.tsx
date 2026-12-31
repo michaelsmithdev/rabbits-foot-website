@@ -145,6 +145,7 @@ export default function WorkGallery() {
                           : "(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 25vw"
                       }
                       loading="lazy"
+                      style={{ objectPosition: image.position }}
                       className="object-cover transition duration-500 group-hover:scale-[1.035]"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
